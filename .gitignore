@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+*.task
+*.tflite
+*.bak
+cap_*.png
+portal_screenshot_*.png
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
